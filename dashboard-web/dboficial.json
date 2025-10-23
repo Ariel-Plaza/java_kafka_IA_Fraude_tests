@@ -1,0 +1,76 @@
+{
+  "alerts": [
+    {
+      "id": "T-1001",
+      "monto": 250000,
+      "fecha": "2025-10-01",
+      "hora": "14:10",
+      "ubicacion": "AR",
+      "bandera": "sospechoso"
+    },
+    {
+      "id": "T-1002",
+      "monto": 5000,
+      "fecha": "2025-10-01",
+      "hora": "14:11",
+      "ubicacion": "AR",
+      "bandera": "ok"
+    },
+    {
+      "id": "T-1002",
+      "monto": 5000,
+      "fecha": "2025-10-01",
+      "hora": "14:11",
+      "ubicacion": "AR",
+      "bandera": "ok"
+    },
+    {
+      "fecha": "2025-01-01",
+      "ubicacion": "Osorno",
+      "monto": 250000,
+      "hora": "05:52",
+      "bandera": "sospechosa",
+      "id": "T-2050"
+    },
+    {
+      "fecha": "2025-01-02",
+      "ubicacion": "CHL",
+      "monto": 20000,
+      "hora": "05:52",
+      "bandera": "ok",
+      "id": "T-3001"
+    },
+    {
+      "fecha": "2025-01-01",
+      "ubicacion": "Osorno",
+      "monto": 250000,
+      "hora": "05:52",
+      "bandera": "sospechosa",
+      "id": "T-3001"
+    },
+    {
+      "fecha": "2025-01-01",
+      "ubicacion": "Chile",
+      "monto": 250000,
+      "hora": "05:52",
+      "bandera": "sospechosa",
+      "id": "T-4001"
+    },
+    {
+      "fecha": "2025-01-01",
+      "ubicacion": "Peru",
+      "monto": 250000,
+      "hora": "05:52",
+      "bandera": "sospechosa",
+      "id": "T-5001"
+    },
+    {
+      "fecha": "2025-01-01",
+      "ubicacion": "Guatemala",
+      "monto": 250000,
+      "hora": "05:52",
+      "bandera": "sospechosa",
+      "id": "T-6001"
+    }
+  ]
+}
